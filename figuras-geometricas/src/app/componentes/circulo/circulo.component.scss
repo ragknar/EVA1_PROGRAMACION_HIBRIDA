@@ -1,0 +1,44 @@
+.descripcion {
+  font-size: 0.95rem;
+  color: var(--ion-color-medium-shade);
+  margin-bottom: 12px;
+}
+
+.detalle-formula {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.leyenda p {
+  margin: 4px 0;
+  color: #9b1c1c;
+  font-size: 0.95rem;
+}
+
+.imagen-figura {
+  width: 145px;
+  height: 145px;
+  flex-shrink: 0;
+}
+
+.formulario-figura {
+  margin: 16px;
+}
+
+.boton-calcular {
+  margin-top: 16px;
+}
+
+.mensaje-error {
+  font-size: 0.85rem;
+  margin: 8px 4px 0 4px;
+}
+
+.resultado {
+  margin: 16px;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--ion-text-color);
+}

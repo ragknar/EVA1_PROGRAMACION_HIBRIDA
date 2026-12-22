@@ -1,0 +1,42 @@
+.descripcion {
+  font-size: 0.95rem;
+  color: var(--ion-color-medium-shade);
+  margin-bottom: 12px;
+}
+
+.contenedor-imagen {
+  display: flex;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.imagen-figura {
+  width: 210px;
+  height: 170px;
+}
+
+.formula-matematica {
+  font-size: 1.25rem;
+  color: #000000;
+  margin-top: 8px;
+}
+
+.formulario-figura {
+  margin: 16px;
+}
+
+.boton-calcular {
+  margin-top: 16px;
+}
+
+.mensaje-error {
+  font-size: 0.85rem;
+  margin: 8px 4px 0 4px;
+}
+
+.resultado {
+  margin: 16px;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--ion-text-color);
+}

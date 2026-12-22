@@ -1,0 +1,86 @@
+<!-- Tarjeta informativa con la definición, diagrama y fórmula del triángulo -->
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Triángulo</ion-card-title>
+    <ion-card-subtitle>Perímetro</ion-card-subtitle>
+  </ion-card-header>
+
+  <ion-card-content>
+    <p class="descripcion">
+      El perímetro de un triángulo es la suma de las longitudes de sus tres lados.
+      En otras palabras, es la medida total del contorno o borde del triángulo.
+    </p>
+
+    <div class="contenedor-imagen">
+      <ion-img
+        src="assets/img/triangulo.svg"
+        alt="Diagrama geométrico del perímetro de un triángulo"
+        class="imagen-figura">
+      </ion-img>
+    </div>
+
+    <p class="formula-matematica">
+      <strong><em>p = a + b + c</em></strong>
+    </p>
+  </ion-card-content>
+</ion-card>
+
+<!-- Formulario para ingresar los tres lados del triángulo escaleno -->
+<form #formTriangulo="ngForm" class="formulario-figura">
+  <ion-item>
+    <ion-input
+      label="Lado A (cm)"
+      labelPlacement="stacked"
+      type="number"
+      name="ladoA"
+      required
+      min="0.01"
+      [(ngModel)]="ladoA"
+      (ngModelChange)="onCambioValor()"
+      placeholder="Ej: 10">
+    </ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input
+      label="Lado B (cm)"
+      labelPlacement="stacked"
+      type="number"
+      name="ladoB"
+      required
+      min="0.01"
+      [(ngModel)]="ladoB"
+      (ngModelChange)="onCambioValor()"
+      placeholder="Ej: 20">
+    </ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input
+      label="Lado C (cm)"
+      labelPlacement="stacked"
+      type="number"
+      name="ladoC"
+      required
+      min="0.01"
+      [(ngModel)]="ladoC"
+      (ngModelChange)="onCambioValor()"
+      placeholder="Ej: 15">
+    </ion-input>
+  </ion-item>
+
+  <ion-text color="danger" *ngIf="mensajeError">
+    <p class="mensaje-error">{{ mensajeError }}</p>
+  </ion-text>
+
+  <ion-button
+    class="boton-calcular"
+    (click)="calcularPerimetro()">
+    CALCULAR EL PERÍMETRO
+  </ion-button>
+</form>
+
+<!-- Resultado mostrado únicamente tras presionar el botón mediante *ngIf -->
+<ion-text *ngIf="mostrarResultado">
+  <p class="resultado">El perímetro es {{ perimetro }} cm</p>
+</ion-text>
